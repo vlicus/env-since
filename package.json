@@ -1,0 +1,39 @@
+{
+  "name": "env-since",
+  "version": "0.1.0",
+  "description": "See which environment variables your code started or stopped using since a branch, version or pull.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "bin": {
+    "env-since": "dist/cli.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "environment-variables",
+    "git",
+    "diff",
+    "monorepo",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vlicus/env-since.git"
+  }
+}
